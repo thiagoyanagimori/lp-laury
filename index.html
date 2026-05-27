@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Laury Odontologia — Dra. Debora Laury. Invisalign, Lentes de Contato, Implantes e Harmonização em Osasco.">
+<title>Laury Odontologia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --blue:#1a4f6e;
+  --blue-dark:#0e3a52;
+  --blue-hover:#1e5f84;
+  --ink:#1d1d1f;
+  --sub:#6e6e73;
+  --muted:#a1a1a6;
+  --border:#d2d2d7;
+  --border-light:#e8e8ed;
+  --bg:#ffffff;
+  --bg-off:#f5f5f7;
+  --bg-subtle:#fbfbfd;
+  --display:'Cormorant Garamond',Georgia,serif;
+  --body:'Inter',system-ui,sans-serif;
+  --nav-h:68px;
+  --ease:cubic-bezier(.4,0,.2,1);
+  --ease-spring:cubic-bezier(.16,1,.3,1);
+}
+
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:var(--body);
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+
+/* ── NAV ── */
+nav{
+  position:fixed;
+  top:0;left:0;right:0;
+  height:var(--nav-h);
+  z-index:100;
+  background:rgba(255,255,255,.82);
+  backdrop-filter:saturate(180%) blur(20px);
+  -webkit-backdrop-filter:saturate(180%) blur(20px);
+  border-bottom:1px solid rgba(0,0,0,.08);
+  display:grid;
+  grid-template-columns:1fr auto 1fr;
+  align-items:center;
+  padding:0 clamp(20px,3vw,44px);
+}
+.nav-logo{
+  display:flex;align-items:center;
+  text-decoration:none;
+  justify-self:start;
+  gap:8px;
+}
+.logo-name{
+  font-size:15px;
+  font-weight:500;
+  color:var(--ink);
+  letter-spacing:-.01em;
+}
+.nav-center{
+  display:flex;gap:0;
+  justify-self:center;
+}
+.nav-center a{
+  font-size:13px;
+  font-weight:400;
+  color:var(--sub);
+  text-decoration:none;
+  padding:8px clamp(10px,1.2vw,18px);
+  letter-spacing:-.01em;
+  white-space:nowrap;
+  transition:color .2s;
+}
+.nav-center a:hover{color:var(--ink)}
+.nav-right{
+  display:flex;align-items:center;
+  gap:12px;
+  justify-self:end;
+}
+.nav-btn{
+  font-size:13px;
+  font-weight:400;
+  color:white;
+  background:var(--blue);
+  border:none;
+  padding:9px 20px;
+  border-radius:980px;
+  cursor:pointer;
+  text-decoration:none;
+  white-space:nowrap;
+  transition:background .2s;
+  display:inline-flex;align-items:center;gap:6px;
+  letter-spacing:-.01em;
+}
+.nav-btn:hover{background:var(--blue-hover)}
+
+.hamburger{
+  display:none;
+  flex-direction:column;gap:5px;
+  cursor:pointer;padding:6px;
+  background:none;border:none;
+}
+.hamburger span{
+  width:18px;height:1px;
+  background:var(--ink);display:block;
+}
+.mobile-nav{
+  display:none;
+  position:fixed;
+  top:var(--nav-h);left:0;right:0;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(20px);
+  border-bottom:1px solid var(--border-light);
+  padding:24px 24px 32px;
+  z-index:99;
+  flex-direction:column;gap:0;
+}
+.mobile-nav a{
+  font-size:14px;
+  font-weight:400;
+  color:var(--ink);
+  text-decoration:none;
+  padding:13px 0;
+  border-bottom:1px solid var(--border-light);
+  display:block;
+}
+.mobile-nav .mob-cta{
+  font-size:13px;
+  font-weight:500;
+  color:white;
+  background:var(--blue);
+  text-align:center;
+  padding:13px;
+  margin-top:16px;
+  border-bottom:none;
+  border-radius:8px;
+}
+
+/* ── HERO ── */
+.hero{
+  height:100vh;
+  display:grid;
+  grid-template-columns:1fr 50vw;
+  align-items:stretch;
+  overflow:visible;
+  margin:0;
+  padding:0!important;
+}
+.hero-left{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:calc(var(--nav-h) + 60px) 48px 60px clamp(160px,18vw,300px);
+}
+.hero-eyebrow{
+  font-size:11px;
+  font-weight:500;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  color:var(--blue);
+  margin-bottom:20px;
+}
+.hero h1{
+  font-family:var(--display);
+  font-size:clamp(38px,3.8vw,62px);
+  font-weight:300;
+  line-height:1.04;
+  letter-spacing:-.02em;
+  color:var(--ink);
+  margin-bottom:20px;
+}
+.hero-sub{
+  font-size:17px;
+  font-weight:300;
+  color:var(--sub);
+  line-height:1.65;
+  max-width:380px;
+  margin-bottom:36px;
+  letter-spacing:-.01em;
+}
+.hero-actions{
+  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+}
+.btn-primary{
+  font-size:14px;
+  font-weight:400;
+  color:white;
+  background:var(--blue);
+  padding:11px 24px;
+  border-radius:980px;
+  text-decoration:none;
+  display:inline-flex;align-items:center;gap:8px;
+  letter-spacing:-.01em;
+  transition:background .2s;
+}
+.btn-primary:hover{background:var(--blue-hover)}
+.btn-text{
+  font-size:14px;
+  font-weight:400;
+  color:var(--blue);
+  text-decoration:none;
+  display:inline-flex;align-items:center;gap:5px;
+  letter-spacing:-.01em;
+  transition:gap .2s;
+}
+.btn-text:hover{gap:8px}
+.btn-text svg{transition:transform .2s}
+.btn-text:hover svg{transform:translateX(2px)}
+.hero-photo{
+  width:50vw;
+  height:100vh;
+  overflow:hidden;
+  border-radius:0 0 0 88px;
+  margin:0;
+  padding:0;
+  position:relative;
+  flex-shrink:0;
+}
+.hero-photo img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:left center;
+  display:block;
+}
+
+/* ── SECTION BASE ── */
+section{padding:100px max(32px,calc((100vw - 1100px)/2))}
+.eyebrow{
+  font-size:11px;
+  font-weight:500;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  color:var(--blue);
+  display:block;
+  margin-bottom:14px;
+}
+.section-title{
+  font-family:var(--display);
+  font-size:clamp(38px,4vw,58px);
+  font-weight:300;
+  line-height:1.04;
+  letter-spacing:-.02em;
+  color:var(--ink);
+}
+.section-body{
+  font-size:17px;
+  font-weight:300;
+  color:var(--sub);
+  line-height:1.65;
+  letter-spacing:-.01em;
+}
+
+/* ── DIFFERENTIALS ── */
+.diff-section{
+  padding:80px max(40px,calc((100vw - 1100px)/2));
+  background:var(--bg-off);
+}
+.diff-top{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:80px;
+  align-items:end;
+  margin-bottom:60px;
+}
+.diff-top .section-body{max-width:380px;margin-top:16px}
+.diff-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1px;
+  background:var(--border-light);
+  border:1px solid var(--border-light);
+}
+.diff-item{
+  background:var(--bg-off);
+  padding:40px 36px;
+  transition:background .3s;
+}
+.diff-item:hover{background:white}
+.diff-num{
+  font-size:11px;
+  font-weight:500;
+  color:var(--blue);
+  letter-spacing:.04em;
+  margin-bottom:20px;
+  display:block;
+}
+.diff-title{
+  font-family:var(--display);
+  font-size:20px;
+  font-weight:400;
+  color:var(--ink);
+  letter-spacing:-.02em;
+  line-height:1.2;
+  margin-bottom:10px;
+}
+.diff-desc{
+  font-size:13px;
+  font-weight:300;
+  color:var(--sub);
+  line-height:1.6;
+}
+.diff-tags{
+  display:flex;flex-wrap:wrap;gap:6px;
+  margin-top:16px;
+}
+.diff-tag{
+  font-size:11px;
+  font-weight:400;
+  color:var(--sub);
+  background:white;
+  border:1px solid var(--border-light);
+  padding:3px 10px;
+  border-radius:980px;
+  letter-spacing:-.01em;
+}
+
+/* ── ABOUT ── */
+.about-section{background:white}
+.about-layout{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:100px;
+  align-items:center;
+}
+.about-img{
+  width:100%;
+  aspect-ratio:4/5;
+  overflow:hidden;
+  background:var(--bg-off);
+  position:relative;
+}
+.about-img img{
+  width:100%;height:100%;
+  object-fit:cover;
+  display:block;
+  transition:transform .9s var(--ease);
+}
+.about-img:hover img{transform:scale(1.03)}
+.about-img-placeholder{
+  width:100%;height:100%;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--bg-off);
+}
+.about-text .section-title{margin:12px 0 20px}
+.about-text .section-body{margin-bottom:40px}
+.about-pillars{border-top:1px solid var(--border-light)}
+.pillar{
+  display:flex;align-items:flex-start;gap:20px;
+  padding:22px 0;
+  border-bottom:1px solid var(--border-light);
+}
+.pillar-n{
+  font-size:11px;
+  font-weight:500;
+  color:var(--blue);
+  min-width:20px;
+  padding-top:2px;
+  letter-spacing:.02em;
+}
+.pillar h4{
+  font-size:14px;
+  font-weight:500;
+  color:var(--ink);
+  margin-bottom:4px;
+  letter-spacing:-.01em;
+}
+.pillar p{
+  font-size:13px;
+  font-weight:300;
+  color:var(--sub);
+  line-height:1.6;
+}
+
+/* ── TREATMENTS ── */
+.treats-section{background:var(--bg-off)}
+.treats-header{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:80px;
+  align-items:end;
+  margin-bottom:56px;
+  padding-bottom:40px;
+  border-bottom:1px solid var(--border-light);
+}
+.treats-header .section-body{margin-top:16px;max-width:100%}
+.treats-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+}
+.treat-card{
+  background:white;
+  border-radius:14px;
+  padding:32px 28px;
+  display:flex;
+  flex-direction:column;
+  border:1px solid var(--border-light);
+  transition:transform .4s var(--ease-spring),border-color .2s;
+}
+.treat-card:hover{
+  transform:translateY(-4px);
+  border-color:var(--border);
+}
+.treat-cat{
+  font-size:10px;
+  font-weight:500;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  color:var(--blue);
+  margin-bottom:14px;
+  display:block;
+}
+.treat-card h3{
+  font-family:var(--display);
+  font-size:clamp(22px,1.8vw,28px);
+  font-weight:400;
+  color:var(--ink);
+  letter-spacing:-.02em;
+  line-height:1.15;
+  margin-bottom:12px;
+  flex:1;
+}
+.treat-card p{
+  font-size:13px;
+  font-weight:300;
+  color:var(--sub);
+  line-height:1.6;
+}
+
+/* ── EXAMS ── */
+.exams-section{
+  background:var(--ink);
+  padding:100px max(32px,calc((100vw - 1100px)/2));
+}
+.exams-section .eyebrow{color:rgba(26,79,110,.7)}
+.exams-section .section-title{color:white}
+.exams-layout{
+  display:grid;
+  grid-template-columns:1fr 2fr;
+  gap:80px;
+  align-items:start;
+}
+.exams-intro .section-body{
+  color:rgba(255,255,255,.4);
+  margin-top:20px;
+}
+.exams-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  gap:1px;
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.05);
+  margin-top:56px;
+}
+.exam-item{
+  padding:32px 24px;
+  background:var(--ink);
+  transition:background .2s;
+}
+.exam-item:hover{background:#111}
+.exam-n{
+  font-size:10px;
+  font-weight:500;
+  color:rgba(26,79,110,.6);
+  letter-spacing:.06em;
+  margin-bottom:12px;
+  display:block;
+}
+.exam-name{
+  font-family:var(--display);
+  font-size:17px;
+  font-weight:300;
+  color:rgba(255,255,255,.85);
+  letter-spacing:-.02em;
+  line-height:1.25;
+}
+.exam-desc{
+  font-size:12px;
+  font-weight:300;
+  color:rgba(255,255,255,.3);
+  line-height:1.55;
+  margin-top:8px;
+}
+
+/* ── TEAM ── */
+.team-section{
+  padding:100px max(40px,calc((100vw - 1100px)/2)) 80px;
+  background:white;
+}
+.team-header{
+  text-align:center;
+  margin-bottom:64px;
+}
+.team-header .eyebrow{justify-content:center;display:flex}
+.team-header .section-title{margin-top:12px}
+.team-card{
+  display:grid;
+  grid-template-columns:44% 1fr;
+  border:1px solid var(--border-light);
+  border-radius:20px;
+  overflow:hidden;
+  margin-bottom:64px;
+}
+.team-card-img{overflow:hidden;background:var(--bg-off)}
+.team-card-img img{
+  width:100%;height:100%;
+  display:block;object-fit:cover;
+  object-position:top center;
+  transition:transform .9s var(--ease);
+}
+.team-card:hover .team-card-img img{transform:scale(1.03)}
+.team-card-img-placeholder{
+  width:100%;height:100%;
+  min-height:420px;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--bg-off);
+}
+.team-card-body{
+  padding:48px 52px;
+  display:flex;flex-direction:column;justify-content:center;
+}
+.team-role{
+  font-size:11px;
+  font-weight:500;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  color:var(--blue);
+  display:block;
+  margin-bottom:14px;
+}
+.team-name{
+  font-family:var(--display);
+  font-size:clamp(26px,2.4vw,36px);
+  font-weight:300;
+  color:var(--ink);
+  letter-spacing:-.03em;
+  line-height:1.1;
+  margin-bottom:12px;
+}
+.team-cro{
+  font-size:11px;
+  font-weight:400;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--sub);
+  margin-bottom:32px;
+  display:block;
+}
+.team-quals{border-top:1px solid var(--border-light)}
+.qual-row{
+  display:flex;justify-content:space-between;
+  align-items:baseline;
+  padding:13px 0;
+  border-bottom:1px solid var(--border-light);
+  gap:16px;
+}
+.qual-desc{
+  font-size:13px;font-weight:300;
+  color:var(--ink);line-height:1.4;flex:1;
+  letter-spacing:-.01em;
+}
+.qual-year{
+  font-size:13px;font-weight:300;
+  color:var(--muted);letter-spacing:.02em;
+  white-space:nowrap;
+}
+
+/* ── CTA ── */
+.cta-section{
+  background:var(--bg-off);
+  padding:100px max(32px,calc((100vw - 1100px)/2));
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:48px;flex-wrap:wrap;
+}
+.cta-text h2{
+  font-family:var(--display);
+  font-size:clamp(28px,3.2vw,44px);
+  font-weight:300;
+  color:var(--ink);
+  letter-spacing:-.03em;
+  line-height:1.08;
+  margin-bottom:10px;
+}
+.cta-text p{
+  font-size:15px;font-weight:300;
+  color:var(--sub);letter-spacing:-.01em;
+}
+.cta-actions{display:flex;align-items:center;gap:20px;flex-shrink:0}
+.btn-primary-dark{
+  font-size:13px;font-weight:500;
+  letter-spacing:-.01em;
+  color:white;background:var(--ink);
+  padding:13px 28px;
+  border-radius:980px;
+  text-decoration:none;
+  transition:background .2s;
+}
+.btn-primary-dark:hover{background:#333}
+.btn-link{
+  font-size:13px;font-weight:400;
+  color:var(--sub);text-decoration:none;
+  letter-spacing:-.01em;
+  transition:color .2s;
+}
+.btn-link:hover{color:var(--ink)}
+
+/* ── CONTACT ── */
+.contact-section{background:white;padding:100px max(32px,calc((100vw - 1100px)/2))}
+.contact-layout{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:100px;align-items:start;
+}
+.contact-title{margin:12px 0 40px}
+.contact-rows{border-top:1px solid var(--border-light)}
+.contact-row{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:16px 0;
+  border-bottom:1px solid var(--border-light);
+  text-decoration:none;color:var(--ink);
+  transition:color .2s;gap:12px;
+}
+a.contact-row:hover{color:var(--blue)}
+.crow-label{
+  font-size:11px;font-weight:400;
+  letter-spacing:.04em;text-transform:uppercase;
+  color:var(--muted);margin-bottom:3px;
+}
+.crow-value{
+  font-size:18px;font-weight:300;
+  color:inherit;letter-spacing:-.02em;
+}
+.crow-value-sm{
+  font-size:14px;font-weight:300;
+  color:var(--sub);line-height:1.6;
+}
+.crow-arrow{
+  font-size:16px;color:var(--border);
+  transition:color .2s,transform .2s;flex-shrink:0;
+}
+a.contact-row:hover .crow-arrow{color:var(--blue);transform:translate(2px,-2px)}
+.contact-right .section-title{margin:12px 0 16px}
+.contact-right .section-body{margin-bottom:36px}
+.wa-block{
+  display:flex;align-items:center;justify-content:space-between;
+  background:var(--bg-off);
+  border:1px solid var(--border-light);
+  border-radius:14px;
+  padding:24px 28px;
+  text-decoration:none;
+  transition:border-color .2s,background .2s;
+  gap:16px;margin-top:36px;
+}
+.wa-block:hover{border-color:var(--border);background:white}
+.wa-label{
+  font-size:10px;font-weight:500;
+  letter-spacing:.06em;text-transform:uppercase;
+  color:var(--muted);display:block;margin-bottom:4px;
+}
+.wa-num{
+  font-size:22px;font-weight:300;
+  color:var(--ink);letter-spacing:-.02em;
+}
+.wa-cta-text{
+  font-size:12px;font-weight:500;
+  letter-spacing:.04em;
+  color:var(--blue);
+  display:flex;align-items:center;gap:6px;
+  transition:gap .2s;
+}
+.wa-block:hover .wa-cta-text{gap:10px}
+.wa-cta-text::after{content:'→'}
+.contact-map{
+  margin-top:24px;
+  overflow:hidden;
+  border-radius:12px;
+  border:1px solid var(--border-light);
+}
+.contact-map iframe{
+  width:100%;height:240px;display:block;border:none;
+  filter:grayscale(.15) contrast(.96);
+}
+
+/* ── FOOTER ── */
+footer{
+  background:var(--bg-off);
+  border-top:1px solid var(--border-light);
+  padding:56px max(32px,calc((100vw - 1100px)/2)) 32px;
+}
+.footer-top{
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr 1fr;
+  gap:48px;
+  padding-bottom:48px;
+  border-bottom:1px solid var(--border-light);
+}
+.footer-brand-name{
+  font-size:14px;font-weight:500;
+  color:var(--ink);margin-bottom:10px;
+  letter-spacing:-.01em;
+}
+.footer-desc{
+  font-size:12px;font-weight:300;
+  color:var(--sub);line-height:1.7;max-width:240px;
+}
+.footer-col h5{
+  font-size:11px;font-weight:500;
+  letter-spacing:.04em;text-transform:uppercase;
+  color:var(--sub);margin-bottom:18px;
+}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.footer-col ul a{
+  font-size:12px;font-weight:300;
+  color:var(--sub);text-decoration:none;
+  transition:color .2s;
+}
+.footer-col ul a:hover{color:var(--ink)}
+.footer-bottom{
+  display:flex;justify-content:space-between;align-items:center;
+  padding-top:28px;
+  font-size:11px;font-weight:300;
+  color:var(--muted);gap:16px;flex-wrap:wrap;
+}
+
+/* ── FLOAT WA ── */
+.float-wa{
+  position:fixed;bottom:28px;right:28px;
+  z-index:90;
+}
+.float-wa-btn{
+  width:48px;height:48px;
+  background:var(--ink);
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  text-decoration:none;
+  transition:background .2s,transform .2s;
+}
+.float-wa-btn:hover{background:var(--blue);transform:scale(1.06)}
+
+/* ── REVEAL ── */
+.reveal{
+  opacity:0;transform:translateY(20px);
+  transition:opacity .7s var(--ease),transform .7s var(--ease);
+}
+.reveal.up{opacity:1;transform:none}
+.d1{transition-delay:.08s}
+.d2{transition-delay:.16s}
+.d3{transition-delay:.24s}
+.d4{transition-delay:.32s}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1024px){
+  .hero{grid-template-columns:1fr;height:auto;min-height:100svh;overflow:hidden}
+  .hero-left{padding:calc(var(--nav-h)+48px) 40px 40px}
+  .hero-photo{width:100%;height:55vw;max-height:500px;border-radius:0 0 0 60px}
+  .diff-top{grid-template-columns:1fr;gap:16px}
+  .about-layout,.contact-layout{grid-template-columns:1fr;gap:56px}
+  .team-card{grid-template-columns:1fr}
+  .treats-grid{grid-template-columns:1fr 1fr}
+  .exams-layout{grid-template-columns:1fr}
+  .footer-top{grid-template-columns:1fr 1fr;gap:32px}
+  .treats-header{grid-template-columns:1fr;gap:16px}
+  .cta-section{flex-direction:column;align-items:flex-start}
+}
+@media(max-width:768px){
+  :root{--nav-h:48px}
+  section,
+  .diff-section,
+  .exams-section,
+  .treats-section,
+  .cta-section,
+  .contact-section,
+  .team-section{padding:72px 24px}
+  nav{padding:0 20px}
+  .hero{display:flex!important;flex-direction:column!important;height:auto!important;min-height:0!important;padding:80px 24px 0!important;overflow:hidden!important}
+  .hero-left{width:100%;padding:0;max-width:340px}
+  .hero h1{font-size:36px}
+  .hero-sub{font-size:15px}
+  .hero-photo{width:100%!important;height:56vw!important;max-height:280px;margin-top:40px;border-radius:0 0 0 40px}
+  .nav-center,.nav-right{display:none}
+  .hamburger{display:flex;grid-column:3;justify-self:end}
+  .treats-grid{grid-template-columns:1fr}
+  .diff-grid{grid-template-columns:1fr}
+  .exams-grid{grid-template-columns:1fr 1fr}
+  .footer-top{grid-template-columns:1fr;gap:28px}
+  .team-card-img{min-height:280px}
+  .team-card-body{padding:32px 28px}
+}
+@media(max-width:480px){
+  .exams-grid{grid-template-columns:1fr}
+  .hero h1{font-size:30px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-logo" aria-label="Laury Odontologia">
+    <img src="logo.png" alt="Laury Odontologia" style="height:54px;width:auto;display:block;">
+  </a>
+  <div class="nav-center" role="navigation">
+    <a href="#sobre">Sobre</a>
+    <a href="#tratamentos">Tratamentos</a>
+    <a href="#equipe">Profissional</a>
+    <a href="#contato">Contato</a>
+  </div>
+  <div class="nav-right">
+    <a href="https://wa.me/5511947815212?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="nav-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg> Agendar consulta</a>
+  </div>
+  <button class="hamburger" id="hbg" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-nav" id="mobNav">
+  <a href="#sobre" onclick="closeNav()">Sobre</a>
+  <a href="#tratamentos" onclick="closeNav()">Tratamentos</a>
+  <a href="#equipe" onclick="closeNav()">Profissional</a>
+  <a href="#contato" onclick="closeNav()">Contato</a>
+  <a href="https://wa.me/5511947815212?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="mob-cta" onclick="closeNav()">Agendar consulta</a>
+</div>
+
+<main>
+<!-- HERO -->
+<section class="hero" aria-label="Apresentação">
+  <div class="hero-left reveal">
+    <div class="hero-eyebrow">Odontologia Premium · Osasco</div>
+    <h1>Seu sorriso,<br>cuidado com<br>precisão.</h1>
+    <p class="hero-sub">Invisalign, lentes de contato dental e harmonização orofacial. Tecnologia e cuidado em cada detalhe.</p>
+    <div class="hero-actions">
+      <a href="https://wa.me/5511947815212?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta%20na%20Laury%20Odontologia." target="_blank" rel="noopener" class="btn-primary">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Agendar pelo WhatsApp
+      </a>
+      <a href="#tratamentos" class="btn-text">
+        Ver tratamentos
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <img src="hero.png" alt="Clínica Laury Odontologia" />
+  </div>
+</section>
+
+<!-- DIFFERENTIALS -->
+<section class="diff-section" id="diferenciais" aria-labelledby="diff-title">
+  <div class="diff-top reveal">
+    <div>
+      <span class="eyebrow">Diferenciais</span>
+      <h2 class="section-title" id="diff-title">Referência em<br>estética e função.</h2>
+    </div>
+    <p class="section-body">Combinamos planejamento digital, experiência clínica e tecnologia para entregar resultados precisos e naturais.</p>
+  </div>
+  <div class="diff-grid reveal d2">
+    <div class="diff-item">
+      <span class="diff-num">01</span>
+      <div class="diff-title">Invisalign Doctor</div>
+      <p class="diff-desc">Mais de mil tratamentos com alinhadores realizados. Planejamento digital de alta precisão para resultados previsíveis.</p>
+      <div class="diff-tags">
+        <span class="diff-tag">Scanner 3D</span>
+        <span class="diff-tag">Digital</span>
+        <span class="diff-tag">Certificada</span>
+      </div>
+    </div>
+    <div class="diff-item">
+      <span class="diff-num">02</span>
+      <div class="diff-title">Lentes de Contato Dental</div>
+      <p class="diff-desc">Facetas em porcelana ultrafinas com mínimo desgaste dental. Transformação elegante e duradoura do seu sorriso.</p>
+      <div class="diff-tags">
+        <span class="diff-tag">Porcelana</span>
+        <span class="diff-tag">Mínimo desgaste</span>
+        <span class="diff-tag">Premium</span>
+      </div>
+    </div>
+    <div class="diff-item">
+      <span class="diff-num">03</span>
+      <div class="diff-title">Harmonização Orofacial</div>
+      <p class="diff-desc">Botox e preenchimento com técnica apurada. Realce natural da beleza com segurança e equilíbrio facial.</p>
+      <div class="diff-tags">
+        <span class="diff-tag">Botox</span>
+        <span class="diff-tag">Preenchimento</span>
+        <span class="diff-tag">Harmonização</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="sobre" class="about-section" aria-labelledby="about-title">
+  <div class="about-layout">
+    <div class="reveal">
+      <div class="about-img">
+        <img src="odontopediatria.png" alt="Clínica Laury Odontologia" />
+      </div>
+    </div>
+    <div class="about-text reveal d2">
+      <span class="eyebrow">Sobre a clínica</span>
+      <h2 class="section-title" id="about-title">Odontologia feita<br>com cuidado real.</h2>
+      <p class="section-body">A Laury Odontologia foi criada para oferecer tratamentos de excelência em um ambiente moderno e acolhedor. A Dra. Debora Laury combina formação especializada, tecnologia de ponta e escuta atenta para proporcionar a melhor experiência.</p>
+      <div class="about-pillars">
+        <div class="pillar">
+          <span class="pillar-n">01</span>
+          <div>
+            <h4>Evidências e atualização constante</h4>
+            <p>Formação sólida e tecnologia para diagnósticos precisos e resultados previsíveis.</p>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-n">02</span>
+          <div>
+            <h4>Ambiente acolhedor para todas as idades</h4>
+            <p>Espaço pensado para conforto e tranquilidade — inclusive para crianças.</p>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-n">03</span>
+          <div>
+            <h4>Tecnologia a serviço do sorriso</h4>
+            <p>Scanner digital, equipamentos modernos e protocolos avançados.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TREATMENTS -->
+<section id="tratamentos" class="treats-section" aria-labelledby="treat-title">
+  <div class="treats-header reveal">
+    <div>
+      <span class="eyebrow">Especialidades</span>
+      <h2 class="section-title" id="treat-title">Tratamentos que<br>transformam.</h2>
+    </div>
+    <p class="section-body">Da estética à saúde funcional — soluções completas com a qualidade que você merece.</p>
+  </div>
+  <div class="treats-grid reveal">
+    <div class="treat-card">
+      <span class="treat-cat">Destaque</span>
+      <h3>Invisalign</h3>
+      <p>Alinhamento com alinhadores transparentes. Resultado preciso e conforto total.</p>
+    </div>
+    <div class="treat-card">
+      <span class="treat-cat">Destaque</span>
+      <h3>Lentes de Contato Dental</h3>
+      <p>Facetas ultrafinas para transformação elegante e natural do sorriso.</p>
+    </div>
+    <div class="treat-card">
+      <span class="treat-cat">Estética</span>
+      <h3>Botox & Preenchimento</h3>
+      <p>Harmonização orofacial com técnica e cuidado, realçando sua beleza naturalmente.</p>
+    </div>
+    <div class="treat-card">
+      <span class="treat-cat">Odontologia</span>
+      <h3>Odontopediatria</h3>
+      <p>Atendimento acolhedor para crianças, criando hábitos saudáveis desde cedo.</p>
+    </div>
+    <div class="treat-card">
+      <span class="treat-cat">Odontologia</span>
+      <h3>Implantes Dentários</h3>
+      <p>Implantes com planejamento digital preciso para devolver função e estética.</p>
+    </div>
+    <div class="treat-card">
+      <span class="treat-cat">Odontologia</span>
+      <h3>Endodontia</h3>
+      <p>Tratamento de canal com técnicas modernas para preservar o dente natural.</p>
+    </div>
+    <div class="treat-card">
+      <span class="treat-cat">Odontologia</span>
+      <h3>Clareamento Dental</h3>
+      <p>Protocolos seguros e resultados duradouros para um sorriso mais luminoso.</p>
+    </div>
+    <div class="treat-card">
+      <span class="treat-cat">Odontologia</span>
+      <h3>Ortodontia</h3>
+      <p>Aparelhos fixos e removíveis com planejamento especializado.</p>
+    </div>
+    <div class="treat-card">
+      <span class="treat-cat">Odontologia</span>
+      <h3>Limpeza & Profilaxia</h3>
+      <p>Profilaxia profissional para manter a saúde bucal sempre em dia.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- TEAM -->
+<section id="equipe" class="team-section" aria-labelledby="team-title">
+  <div class="team-header reveal">
+    <span class="eyebrow">Nossa profissional</span>
+    <h2 class="section-title" id="team-title">Qualificação &<br>Dedicação</h2>
+  </div>
+  <div class="team-card reveal">
+    <div class="team-card-img">
+      <div class="team-card-img-placeholder">
+        <img src="laury.jpg" alt="Dra. Debora Laury" style="width:100%;height:100%;object-fit:cover;display:block;object-position:top center" />
+      </div>
+    </div>
+    <div class="team-card-body">
+      <span class="team-role">Cirurgiã Dentista</span>
+      <h3 class="team-name">Dra. Débora<br>Laury</h3>
+      <span class="team-cro">CROSP 91901</span>
+      <div class="team-quals">
+        <div class="qual-row"><span class="qual-desc">Cirurgiã Dentista</span><span class="qual-year">—</span></div>
+        <div class="qual-row"><span class="qual-desc">Especialista em Ortodontia</span><span class="qual-year">—</span></div>
+        <div class="qual-row"><span class="qual-desc">Mestranda em Ortodontia</span><span class="qual-year">—</span></div>
+        <div class="qual-row"><span class="qual-desc">Invisalign Doctor</span><span class="qual-year">—</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-section reveal" aria-label="Agendamento">
+  <div class="cta-text">
+    <h2>Pronto para cuidar<br>do seu sorriso?</h2>
+    <p>Agende sua consulta na Laury Odontologia.</p>
+  </div>
+  <div class="cta-actions">
+    <a href="https://wa.me/5511947815212?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta%20na%20Laury%20Odontologia." target="_blank" rel="noopener" class="btn-primary-dark">Agendar pelo WhatsApp</a>
+    <a href="tel:+5511947815212" class="btn-link">(11) 94781-5212</a>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section id="contato" class="contact-section" aria-labelledby="contact-title">
+  <div class="contact-layout">
+    <div class="reveal">
+      <span class="eyebrow">Contato</span>
+      <h2 class="section-title contact-title" id="contact-title">Fale com<br>nossa equipe.</h2>
+      <div class="contact-rows">
+        <a href="https://wa.me/5511947815212" target="_blank" rel="noopener" class="contact-row">
+          <div><div class="crow-label">WhatsApp</div><div class="crow-value">(11) 94781-5212</div></div>
+          <span class="crow-arrow">↗</span>
+        </a>
+        <a href="tel:+551129227445" class="contact-row">
+          <div><div class="crow-label">Telefone fixo</div><div class="crow-value">(11) 2922-7445</div></div>
+          <span class="crow-arrow">↗</span>
+        </a>
+        <a href="https://www.instagram.com/laury_odontologia/" target="_blank" rel="noopener" class="contact-row">
+          <div><div class="crow-label">Instagram</div><div class="crow-value">@laury_odontologia</div></div>
+          <span class="crow-arrow">↗</span>
+        </a>
+        <div class="contact-row" style="cursor:default">
+          <div><div class="crow-label">Horário</div><div class="crow-value-sm">Segunda: 08:30–18:00<br>Terça a sábado: 09:00–19:00<br>Domingo: Fechado</div></div>
+        </div>
+        <div class="contact-row" style="cursor:default">
+          <div><div class="crow-label">Endereço</div><div class="crow-value-sm">R. Eclísio Viviani, 153<br>Centro, Osasco — SP</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-right reveal d2">
+      <span class="eyebrow">Agendamento</span>
+      <h2 class="section-title" style="margin-top:12px;margin-bottom:16px">Sua consulta<br>a um clique.</h2>
+      <p class="section-body">O canal mais direto para agendar é o WhatsApp. Respondemos com agilidade e oferecemos orientação personalizada desde o primeiro contato.</p>
+      <a href="https://wa.me/5511947815212?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta%20na%20Laury%20Odontologia." target="_blank" rel="noopener" class="wa-block">
+        <div><span class="wa-label">WhatsApp</span><div class="wa-num">(11) 94781-5212</div></div>
+        <span class="wa-cta-text">Agendar agora</span>
+      </a>
+      <div class="contact-map">
+        <iframe
+          src="https://maps.google.com/maps?q=R.+Ecl%C3%ADsio+Viviani,+153+Centro+Osasco+SP+06018-140&output=embed&z=16"
+          allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Localização Laury Odontologia">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <img src="logo.png" alt="Laury Odontologia" style="height:54px;width:auto;display:block;margin-bottom:10px;">
+      <p class="footer-desc">Odontologia moderna e humanizada em Osasco. Cuidado especializado para toda a família.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Navegação</h5>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#tratamentos">Tratamentos</a></li>
+        <li><a href="#equipe">Profissional</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Especialidades</h5>
+      <ul>
+        <li><a href="#tratamentos">Invisalign</a></li>
+        <li><a href="#tratamentos">Lentes de Contato</a></li>
+        <li><a href="#tratamentos">Botox & Preenchimento</a></li>
+        <li><a href="#tratamentos">Implantes</a></li>
+        <li><a href="#tratamentos">Odontopediatria</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contato</h5>
+      <ul>
+        <li><a href="https://wa.me/5511947815212" target="_blank" rel="noopener">(11) 94781-5212</a></li>
+        <li><a href="tel:+551129227445">(11) 2922-7445</a></li>
+        <li><a href="https://www.instagram.com/laury_odontologia/" target="_blank" rel="noopener">@laury_odontologia</a></li>
+        <li><a href="#contato">R. Eclísio Viviani, 153</a></li>
+        <li><a href="#contato">Centro, Osasco — SP</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Laury Odontologia. Todos os direitos reservados.</span>
+    <span>Seg: 08:30–18:00 · Ter–Sáb: 09:00–19:00 · Dom: Fechado</span>
+  </div>
+</footer>
+
+<!-- FLOAT WA -->
+<div class="float-wa">
+  <a href="https://wa.me/5511947815212?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="float-wa-btn" aria-label="WhatsApp">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+</div>
+
+<script>
+const hbg=document.getElementById('hbg');
+const mobNav=document.getElementById('mobNav');
+let open=false;
+hbg.addEventListener('click',()=>{
+  open=!open;
+  mobNav.style.display=open?'flex':'none';
+  hbg.setAttribute('aria-expanded',open);
+});
+function closeNav(){open=false;mobNav.style.display='none';hbg.setAttribute('aria-expanded','false')}
+
+const io=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('up')});
+},{threshold:.08,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+window.addEventListener('scroll',()=>{
+  document.querySelector('nav').style.borderBottomColor=
+    window.scrollY>20?'rgba(0,0,0,.08)':'transparent';
+},{passive:true});
+</script>
+</body>
+</html>
